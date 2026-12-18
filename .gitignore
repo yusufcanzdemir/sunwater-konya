@@ -10,3 +10,10 @@ pipeline/outputs/
 pipeline/.venv/
 __pycache__/
 .pytest_cache/
+
+# Belgeler, raporlar ve teslim dosyaları repoda tutulmaz (yerelde belgeler/ içinde)
+belgeler/
+*.pdf
+*.docx
+*.pptx
+*.xlsx

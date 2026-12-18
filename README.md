@@ -17,9 +17,8 @@ The Konya Closed Basin (Türkiye) is losing groundwater. In a closed basin the w
 | Institutional panel | `/panel` (`src/panel/`) | Map of all fields by budget status, filters, natural-language query, field detail, season player, basin tab, method and validation page, CSV |
 | Field planner | `/planla` (`src/App.tsx`, `src/engine/`) | FAO-56 water balance and solar pumping plan for a field drawn or described by the farmer (outside the pilot) |
 | Telegram bot | `api/` | Links a farmer to a pilot field by location, sends the satellite season summary and the weekly solar irrigation plan |
-| Documentation | `docs/` | `METHODOLOGY.md`, `VALIDATION.md`, `DATA_SOURCES.md` |
 
-The decision log and the stage-by-stage plan are in `PLAN.md` (Turkish).
+Planning notes, method and validation write-ups and competition documents are kept outside this repository.
 
 ## Architecture
 
@@ -56,7 +55,7 @@ The pipeline runs offline and writes static files; the web app and the bot only 
 
 ## Results in one paragraph (2025)
 
-Measured blue water in the pilot: 221 million m³ (range 159–261). Against an efficient-irrigation (drip) reference, 801 of 3,147 irrigated fields are over budget and 1,570 borderline. An independent Landsat energy-balance model (SEBAL) gives about two-thirds of the NDVI-Kc values on crop days, a gap that is mostly structural (advection), so no calibration was applied. GRACE shows basin groundwater storage falling by 2.7 cm/yr (1.6 km³/yr) in 2018–2024, against no significant trend in 2003–2017. Details and limits: `docs/VALIDATION.md`.
+Measured blue water in the pilot: 221 million m³ (range 159–261). Against an efficient-irrigation (drip) reference, 801 of 3,147 irrigated fields are over budget and 1,570 borderline. An independent Landsat energy-balance model (SEBAL) gives about two-thirds of the NDVI-Kc values on crop days, a gap that is mostly structural (advection), so no calibration was applied. GRACE shows basin groundwater storage falling by 2.7 cm/yr (1.6 km³/yr) in 2018–2024, against no significant trend in 2003–2017.
 
 ## Setup
 
